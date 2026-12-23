@@ -1,2 +1,0 @@
-# TIU
-Soal TIU 
